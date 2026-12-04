@@ -1,0 +1,8 @@
+{
+  "name": "AttendEase – Smart Student Attendance Management System",
+  "description": "A modern university LMS-inspired student attendance dashboard featuring subject and attendance CRUD, automatic percentage calculation, 75% threshold forecasting, reports with CSV export, calendar tracking, and persistent browser storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
