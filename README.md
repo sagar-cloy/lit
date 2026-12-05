@@ -252,3 +252,5 @@ On first launch, AttendEase seeds realistic sample records in `localStorage` for
 ## 13. License
 
 This project is released under the **MIT License**. You are free to use, modify, and distribute it for academic, personal, and portfolio purposes.
+#   U p d a t e d   i n   f e a t u r e   b r a n c h  
+ 
